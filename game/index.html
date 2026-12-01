@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>NEON TIDE — 12 Waves at Lantern Pier</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070b24;
+    color: #dfe8ff;
+    font-family: "Courier New", monospace;
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  h1 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 4px;
+    color: #ffd23f;
+    text-shadow: 0 0 18px rgba(255, 157, 226, 0.8);
+  }
+  canvas {
+    display: block;
+    width: min(1280px, 96vw);
+    height: auto;
+    background: #070b24;
+    border: 2px solid #ff9de2;
+    box-shadow: 0 0 32px rgba(255, 157, 226, 0.35);
+  }
+  #status {
+    margin: 0;
+    font-size: 14px;
+    color: #9fb4d8;
+    text-align: center;
+    max-width: 96vw;
+  }
+</style>
+</head>
+<body>
+<h1>NEON TIDE — 12 WAVES AT LANTERN PIER</h1>
+<canvas id="game" width="1280" height="720"></canvas>
+<p id="status" aria-live="polite">Loading the tide…</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
